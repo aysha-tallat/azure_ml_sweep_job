@@ -9,7 +9,7 @@ import os
 # -----------------------------
 ml_client = MLClient(
     DefaultAzureCredential(),
-    subscription_id="eba44da4-5560-4f41-afef-e615f700844b",  # 🔑 replace 
+    subscription_id="your subscription id", 
     resource_group_name="rg-dp100",
     workspace_name="mlws-dp100"
 )
@@ -28,7 +28,7 @@ job = command(
     display_name="heart-classification-RandomForest",
     description="Hyperparameter tunning heart disease classification model using Azure ML SDK v2",
     experiment_name="heart_experiment-ensemblelearning-RandomForest",
-    tags={"model_type": "RandomForest", "author": "aysha_talat"},  # 🔑 replace with your name
+    tags={"model_type": "RandomForest", "author": "aysha_talat"}, 
 )
 
 # -----------------------------

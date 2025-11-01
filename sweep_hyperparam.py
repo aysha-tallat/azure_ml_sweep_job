@@ -5,7 +5,7 @@ from azure.identity import DefaultAzureCredential
 # 🔹 Connect to your workspace
 ml_client = MLClient(
     DefaultAzureCredential(),
-    subscription_id="eba44da4-5560-4f41-afef-e615f700844b",
+    subscription_id="your subscription id",
     resource_group_name="rg-dp100",
     workspace_name="mlws-dp100",
 )

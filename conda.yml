@@ -1,4 +1,4 @@
-name: mlflow
+name: sweep_env
 channels:
   - defaults
   - conda-forge
